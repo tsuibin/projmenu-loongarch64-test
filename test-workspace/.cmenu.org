@@ -1,0 +1,5 @@
+* build
+** compile
+ make -j8
+** clean
+ make clean
