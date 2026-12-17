@@ -1,0 +1,8 @@
+cca810b133406e0134cafe43f4613669e48727df2de0f5cdbabb4de7d0a4f5cb  ./README.md
+dc3785ff0088feb5ba7dc95e2010c9d41f349546a1c1883bbb137a79b0eec2ee  ./TEST-REPORT.md
+b53ee76134eaafd3d824b934a5194e6bbf9d96ade4f5897f5caeb59a4479462c  ./scripts/install-extension.sh
+9c904ada12ed586241919728aa55105fbd11f0c3c6a51fb04ef7efc6e5aaecfc  ./scripts/launch-test.sh
+cc42071d8583b131b6c66ed74982ec95b75eb3a75fce62a439383be62e46866a  ./scripts/setup-env.sh
+5de9514b00dfbee0fef13f46ff742ea223df42eee2281dc26c2b8de63c494a58  ./scripts/test-parser-installed.js
+b0feb8764a722cd34cf5587e69754c976d33c85fe6fea8dd6a705ae4a07aa025  ./scripts/test-parser.js
+34350d7bd3de2bb6d9f4bd76c692a3daaf09f5efc1b6575b699f3145e0d6195c  ./test-workspace/.cmenu.org
